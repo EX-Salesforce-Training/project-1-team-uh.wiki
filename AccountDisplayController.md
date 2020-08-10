@@ -1,4 +1,4 @@
-# Controller for [AccountDisplay visual force page](https://github.com/EX-Salesforce-Training/project-1-team-uh/wiki/AccountDisplay-Page).
+Controller for [AccountDisplay visual force page](https://github.com/EX-Salesforce-Training/project-1-team-uh/wiki/AccountDisplay-Page).
 
 ## Getting Current User ID 
 In order to query for data specific to current user, the id of the current user is needed. We call on the session and locate the id, assigning it to the `userId` variable.
