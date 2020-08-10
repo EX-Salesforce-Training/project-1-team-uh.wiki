@@ -1,0 +1,1 @@
+This processed is used to close the case, the associated manager(system admin) is using it to check cases that meet specific requirements in order to close the cases. The requirement is that the cases have to have a case reason equal to 'Package Stolen,Package Damaged,Package Delivery Information,Package Delivery Fees', so it can be checked over and approved by the manager.
