@@ -1,0 +1,1 @@
+For our project, Logan created a process that increased the cost of all mail with a destination of New York that is not marked as delivered. This process will only occur when the record is created, to prevent the cost from going up on each stage.
