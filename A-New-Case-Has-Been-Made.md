@@ -1,0 +1,1 @@
+This is case is used to create a new class that notifies the System Admin that a new case has been made, and has been sent to the NA Cases Web team. The Task made allows the system admin to see the status of the case, and any associated information that goes along with it.
