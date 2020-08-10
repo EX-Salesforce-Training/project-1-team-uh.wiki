@@ -1,2 +1,2 @@
-![Postal Service Banner](../project-1-team-uh/PSBanner.png)
+![Postal Service Banner](./project-1-team-uh/PSBanner.png)
 ## Welcome to the project-1-team-uh wiki!
