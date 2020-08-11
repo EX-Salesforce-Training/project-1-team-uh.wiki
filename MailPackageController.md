@@ -2,7 +2,7 @@ Click [here](https://github.com/EX-Salesforce-Training/project-1-team-uh/blob/ma
 
 Controller used for the [Packages](https://github.com/EX-Salesforce-Training/project-1-team-uh/blob/master/Project%201/force-app/main/default/pages/Packages.page) visual force page.
 
-##The Plan
+## The Plan
 We need to get all Mail__c of the currently logged in user.
 Mail__c belong to an Inhabitant__c, which belongs to a Contact, which belongs to a User.
 Contacts can have multiple Inhabitants. Inhabitants can have multiple Mails.
