@@ -9,7 +9,7 @@ In order to get the Mails of the current user, we must get all the Inhabitant__c
 Being that we have the userID, we simply work in reverse.
 
 ## Get current user ID
-First we need the user id. `Auth.SessionManagement.getCurrentSession()` returns a map with information on the current session. We assign that to the `session` variable,  assigning the value of 'UserId' to the variable 'userID'.
+First we need the user id. `Auth.SessionManagement.getCurrentSession()` returns a map with information on the current session. We assign that to the `session` variable,  assigning the value of 'UserId' to the variable `userID`.
 
 ## Getting Inhabitants
 We query for a the contactID from the user using the `userID` variable, then query for a Contact record with `u.contactID` (from the previous query). We store that Contact record inside a variable called `contact`.
