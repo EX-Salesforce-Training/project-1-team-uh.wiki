@@ -1,6 +1,6 @@
 Click [here](https://github.com/EX-Salesforce-Training/project-1-team-uh/blob/master/Project%201/force-app/main/default/classes/MailPackageController.cls) to see the code.
 
-Controller used for the [Packages](https://github.com/EX-Salesforce-Training/project-1-team-uh/blob/master/Project%201/force-app/main/default/pages/Packages.page) visual force page.
+Controller used for the [Packages](https://github.com/EX-Salesforce-Training/project-1-team-uh/wiki/Packages) visual force page.
 
 ## The Plan
 We need to get all Mail__c of the currently logged in user.
